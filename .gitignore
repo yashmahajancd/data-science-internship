@@ -1,0 +1,10 @@
+# Jupyter & Anaconda auto-generated folders
+.ipynb_checkpoints/
+.virtual_documents/
+anaconda_projects/
+
+# Python cache & virtual environments (future tasks ke liye useful)
+__pycache__/
+*.pyc
+.venv/
+env/
