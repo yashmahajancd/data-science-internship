@@ -8,23 +8,24 @@ Here, you will find practical implementations, Jupyter Notebooks, research repor
 
 Each task is organized into its own dedicated directory for clarity and easy navigation:
 
-```
+```text
 Data-Science-Internship/
-├── Task-01-Intro-to-Data-Science/     # Research report & foundational overview
-├── Task-02-Python-Basics/             # (Upcoming)
+├── Task-01-Intro-to-Data-Science/      # Research report & foundational overview
+├── Task-02-Python-for-Data-Science/    # 11 modules + Retail Sales Analyzer mini-project
 ├── ...
-├── Task-25-Final-Capstone/            # (Upcoming)
-└── README.md                          # Main internship tracker & documentation
+├── Task-25-Final-Capstone/             # (Upcoming)
+├── .gitignore                          # Excludes checkpoints, cache & Anaconda DBs
+└── README.md                           # Main internship tracker & documentation
 ```
 
-> **Note:** Local environment and cache folders (such as `.ipynb_checkpoints/`, `.virtual_documents/`, and `anaconda_projects/`) are recommended to be added to a `.gitignore` file to keep the repository clean.
+> **Note:** Local environment and cache folders (such as `.ipynb_checkpoints/`, `.virtual_documents/`, and `anaconda_projects/`) are ignored via `.gitignore` to keep the repository clean.
 
 ## 📊 25-Task Roadmap & Progress Tracker
 
 | Task No. | Task Title | Status | Folder / Work | Key Resources | 
 | ----- | ----- | ----- | ----- | ----- | 
 | **01** | Intro to Data Science: What & Why | ✅ Completed | [`Task-01-Intro-to-Data-Science`](./Task-01-Intro-to-Data-Science) | [Web](https://www.ibm.com/topics/data-science) • [Video](https://youtu.be/X3paOmcrTiQ) | 
-| **02** | Python for Data Science basics | ⏳ Pending | — | [Web](https://www.w3schools.com/python/) • [Video](https://youtu.be/rfscVS0vtbW) | 
+| **02** | Python for Data Science basics | ✅ Completed | [`Task-02-Python-for-Data-Science`](./Task-02-Python-for-Data-Science) | [Web](https://www.w3schools.com/python/) • [Video](https://youtu.be/rfscVS0vtbW) | 
 | **03** | Jupyter Notebook setup & basics | ⏳ Pending | — | [Web](https://jupyter.org/try-jupyter/lab/) • [Video](https://youtu.be/HW29067qVWk) | 
 | **04** | NumPy fundamentals | ⏳ Pending | — | [Web](https://numpy.org/learn/) • [Video](https://youtu.be/QUT1VHiLmmI) | 
 | **05** | Pandas: Series, DataFrame, indexing | ⏳ Pending | — | [Web](https://pandas.pydata.org/docs/) • [Video](https://youtu.be/vmEHCJofsIg) | 
