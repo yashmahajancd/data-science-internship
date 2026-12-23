@@ -1,0 +1,2 @@
+Day 1: Python basics
+Day 2: Data structures
