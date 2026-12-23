@@ -1,0 +1,13 @@
+RETAIL SALES REPORT
+Total revenue: Rs 256,800
+Average daily sales: Rs 64,200
+Best seller (units): Mouse
+Top product (revenue): Laptop
+Low sales (< 5 units): Laptop, Keyboard
+
+Product      Units     Revenue
+Laptop           3     135,000
+Mobile           5     100,000
+Mouse           25      12,500
+Headphones       5       7,500
+Keyboard         2       1,800
