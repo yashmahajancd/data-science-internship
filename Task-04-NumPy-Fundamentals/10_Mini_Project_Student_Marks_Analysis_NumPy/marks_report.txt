@@ -1,0 +1,6 @@
+STUDENT MARKS REPORT (synthetic data)
+Students: 30  Subjects: 5
+Class average: 72.3
+Best subject on average: Computer
+Weakest subject on average: History
+Topper: S10 (88.2%)
