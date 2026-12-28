@@ -1,0 +1,7 @@
+EMPLOYEE DATA REPORT (synthetic data)
+Employees: 40   Departments: 5
+Average monthly salary: Rs 54,101
+Highest average salary: Engineering
+Largest department: Sales (13 employees)
+High performers (rating 4+): 15
+Total annual bonus pool: Rs 1,003,539
