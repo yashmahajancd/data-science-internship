@@ -13,6 +13,7 @@ Data-Science-Internship/
 ├── Task-01-Intro-to-Data-Science/              # Research report & foundational overview
 ├── Task-02-Python-for-Data-Science/            # 11 modules + Retail Sales Analyzer mini-project
 ├── Task-03-Jupyter-Notebook-Setup-and-Basics/  # 10 modules + Expense Tracker Notebook mini-project
+├── Task-04-NumPy-Fundamentals/                 # 12 modules + Student Marks Analysis mini-project
 ├── ...
 ├── Task-25-Final-Capstone/                     # (Upcoming)
 ├── .gitignore                                  # Excludes checkpoints, cache & Anaconda DBs
@@ -24,11 +25,11 @@ Data-Science-Internship/
 ## 📊 25-Task Roadmap & Progress Tracker
 
 | Task No. | Task Title | Status | Folder / Work | Key Resources | 
-| :---: | :--- | :---: | :--- | :--- | 
+| ----- | ----- | ----- | ----- | ----- | 
 | **01** | Intro to Data Science: What & Why | ✅ Completed | [`Task-01-Intro-to-Data-Science`](./Task-01-Intro-to-Data-Science) | [Web](https://www.ibm.com/topics/data-science) • [Video](https://youtu.be/X3paOmcrTiQ) | 
 | **02** | Python for Data Science basics | ✅ Completed | [`Task-02-Python-for-Data-Science`](./Task-02-Python-for-Data-Science) | [Web](https://www.w3schools.com/python/) • [Video](https://youtu.be/rfscVS0vtbW) | 
 | **03** | Jupyter Notebook setup & basics | ✅ Completed | [`Task-03-Jupyter-Notebook-Setup-and-Basics`](./Task-03-Jupyter-Notebook-Setup-and-Basics) | [Web](https://jupyter.org/try-jupyter/lab/) • [Video](https://youtu.be/HW29067qVWk) | 
-| **04** | NumPy fundamentals | ⏳ Pending | — | [Web](https://numpy.org/learn/) • [Video](https://youtu.be/QUT1VHiLmmI) | 
+| **04** | NumPy fundamentals | ✅ Completed | [`Task-04-NumPy-Fundamentals`](./Task-04-NumPy-Fundamentals) | [Web](https://numpy.org/learn/) • [Video](https://youtu.be/QUT1VHiLmmI) | 
 | **05** | Pandas: Series, DataFrame, indexing | ⏳ Pending | — | [Web](https://pandas.pydata.org/docs/) • [Video](https://youtu.be/vmEHCJofsIg) | 
 | **06** | Data cleaning (missing values, duplicates) | ⏳ Pending | — | [Web](https://www.datacamp.com/tutorial/data-cleaning-python) • [Video](https://youtu.be/ZOX18HfLHGQ) | 
 | **07** | Data wrangling & transformation | ⏳ Pending | — | [Web](https://pandas.pydata.org/docs/user_guide/) • [Video](https://youtu.be/CLrFRGZBOeA) | 
@@ -54,8 +55,13 @@ Data-Science-Internship/
 ## 🛠️ Tech Stack & Tools
 
 * **Language:** Python 3.x
+
 * **Environment:** Jupyter Notebook / JupyterLab / Anaconda
+
 * **Data Manipulation:** NumPy, Pandas
+
 * **Data Visualization:** Matplotlib, Seaborn
+
 * **Machine Learning:** Scikit-learn
+
 * **Version Control:** Git & GitHub
