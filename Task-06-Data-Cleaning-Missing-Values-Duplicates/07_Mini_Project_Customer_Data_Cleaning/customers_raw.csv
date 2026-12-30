@@ -1,0 +1,59 @@
+customer_id,name,email,phone,age,city,signup_date,income,segment,score
+2030,KABIR MEHTA,kabir.mehta30@example.com,9618816289,unknown,Surat,2025-02-27,25500,Basic,2
+2034,Isha Mehta,isha.mehta34@example.com,6234940869,66,Mumbai,2024-03-12,N/A,Premium,5
+2031,Mira Joshi,mira.joshi31@example.com,7775272187,26,Mumbai,02/01/2025,91000,Gold,
+2011,Tara Verma,tara.verma11@example.com,+91 61359 49983,23,Pune,2025-10-09,51000,Basic,99
+2037,Ravi Patel,ravi.patel37@example.com,8804044625,150,Ahmedabad,"Sep 17, 2024",Rs 109500,premium,
+2016,  Ravi Rao ,,+91 76650 82570,22,Ahemdabad,not available,"43,500",gold,5
+2014,Arjun Rao,arjun.rao14@example.com,8308710016,43,Ahmedabad,05/06/2025,74500,Gold,2
+2044,Isha Desai,isha.desai44@example.com,7666283848,65,Pune,2024-09-14,"93,500",basic,4
+2035,Isha Patel,isha.patel35@example.com,7024842085,30, Mumbai ,2024-01-02,,Gold,3
+2041,Tara Desai,tara.desai41@example.com,,21,Ahmedabad,31/01/2024,42500,,4
+2023,  DEV RAO ,dev.rao23@example.com,+91 90108 78271,46,Mumbai,,40000,Gold,2
+2013,Dev Verma,dev.verma13@example.com,9192274222,21,Mumbai,2025-01-06,54500,Basic,3
+2021,Ravi Joshi,RAVI.JOSHI21@EXAMPLE.COM,9493412651,66, Bengaluru ,09/05/2025,56000,,2
+2002,Ravi Mehta,ravi.mehta2@example.com,+91 84860 13037,26,Surat,2025-04-09,61000,Gold,4
+2050,  ISHA DESAI ,isha.desai50@example.com,12345,-5, Surat ,02/10/2025,29500,GOLD ,2
+2018,Mira Desai,mira.desai18@example.com,6007209413,18,Pune,31/05/2024,Rs 118500,Basic,5
+2045,  Neha Nair ,neha.nair45@example.com,+91 67608 19048,69,bengaluru,,"109,500",,5
+2019,ASHA SHAH,ASHA.SHAH19@EXAMPLE.COM,6155917912,62,Surat,2024-11-15,132500,gold,2
+2029,Ravi Patel,RAVI.PATEL29@EXAMPLE.COM,6698647942,33,pune,not available,24500,Premium,1
+2046,Mira Shah,mira.shah46@example.com,9096848629,30,Pune,2024-03-11,"144,500",Basic,3
+2032,Tara Nair,tara.nair32@example.com,,27,Surat,2024-10-13,"145,000",Premium,2
+2042,Kabir Joshi,kabir.joshi42@example.com,8268199032,46,Ahmedabad,"Mar 20, 2024",Rs 63500,GOLD,3
+2036,Om Mehta,om.mehta36@example.com,7432924873,58,Pune,2024-09-04,35500,Premium,3
+2049,Isha Verma,isha.verma49@example.com,9553581703,,Surat,2024-02-11,92500,Gold ,3
+2010,Om Mehta,om.mehta10@example.com,7879883648,,Surat,2025-11-01,36500,Gold,4
+2033,Mira Joshi,mira.joshi33@example.com,7411501357,31,Ahmedabad,2024-04-05,94500,Basic,2
+2003,Asha Shah,asha.shah3@example.com,61385-93431,23,Bengaluru,not available,"26,000",Basic,1
+2038,Neha Nair,neha.nair38@example.com,8920258309,51,Bangalore,2025-11-05,"80,500",Premium,1
+2028,Dev Verma,dev.verma28@example.com,63737-83733,unknown,Pune,2025-04-27,67000,Basic,99
+2017,Tara Desai,tara.desai17@example.com,9188462609,36,ahmedabad,2024-02-16,106500,Gold,2
+2022,Arjun Verma,arjun.verma22@example.com,12345,43,Pune,"May 17, 2025",76500,Gold,3
+2020,  NEHA MEHTA,NEHA.MEHTA20@EXAMPLE.COM,91761-24242,49,Bengaluru,31/03/2025,92000,PREMIUM,2
+2025,NEHA DESAI,neha.desai25@example.com,8908100742,-5,Ahmedabad,2025-10-02,"82,500",Basic,4
+2006,Isha Desai,,+91 76807 73038,150, mumbai ,2024-11-27,N/A,Gold,4
+2040,Neha Shah,neha.shah40@example.com,7256952523,52,Bangalore,2024-05-31,47000,Premium,
+2007,Asha Mehta,asha.mehta7example.com,8975881238,19,Surat,2024-08-23,107500,Gold,3
+2012,Dev Shah,dev.shah12@example.com,8702556890,52,Bengaluru,04/05/2025,122500,Gold,
+2001,Tara Verma,TARA.VERMA1@EXAMPLE.COM,+91 78031 98557,,mumbai,"Nov 13, 2024",66500,Gold,4
+2008,  Om Joshi ,om.joshi8@example.com,+91 79793 18710,33,Bengaluru,25/01/2025,"106,500",Basic,4
+2025,  NEHA DESAI,NEHA.DESAI25@EXAMPLE.COM,8908100742,-5,Ahmedabad,2025-10-02,"82,500",Basic,4
+2039,Ravi Joshi,RAVI.JOSHI39@EXAMPLE.COM,8947853000,22,Ahmedabad,2024-06-18,67000,BASIC,1
+2048,Asha Nair,asha.nair48@example.com,9833857602,49,Pune,2024-07-06,N/A,Premium,3
+2047,Tara Shah,tara.shah47@example.com,80830-25372,57,ahmedabad,2025-06-18,24000,Gold ,5
+2027,  Mira Joshi ,mira.joshi27example.com,7214303666,47,Ahemdabad,2025-05-01,53500,Premium,4
+2043,Asha Joshi,asha.joshi43@example.com,84252-08958,,Bangalore,2025-04-05,78500,Premium,1
+2002,  RAVI MEHTA,RAVI.MEHTA2@EXAMPLE.COM,+91 84860 13037,26,Surat,2025-04-09,61000,Gold,4
+2009,Mira Nair,mira.nair9@example.com,9423121033,68,Pune,2024-05-12,,Premium,0
+2037,Ravi Patel,ravi.patel37@example.com,8804044625,150,Ahmedabad,"Sep 17, 2024",Rs 109500,premium,
+2015,Dev Verma,dev.verma15@example.com,,22,Pune,24/11/2024,36500,basic,5
+2029,Ravi Patel,RAVI.PATEL29@EXAMPLE.COM,6698647942,33,pune,not available,24500,Premium,1
+2040,Neha Shah,neha.shah40@example.com,7256952523,52,Bangalore,2024-05-31,47000,Premium,
+2024,Arjun Desai,,7306178654,,Bengaluru,2025-08-12,,Basic,2
+2020,Neha Mehta,neha.mehta20@example.com,91761-24242,49,Bengaluru,31/03/2025,92000,PREMIUM,2
+2004,Mira Shah,,7488577266,,Bengaluru,2025-07-27,96000,Basic,2
+2008,  Om Joshi ,om.joshi8@example.com,+91 79793 18710,33,Bengaluru,25/01/2025,"106,500",Basic,4
+2026,  MIRA JOSHI ,mira.joshi26@example.com,7999820088,47,Surat,2024-08-28,N/A,Premium,3
+2005,  Om Joshi ,om.joshi5@example.com,7435001321,32,Surat,2024-06-27,Rs 56000,Basic,5
+2048,Asha Nair,asha.nair48@example.com,9833857602,49,Pune,2024-07-06,N/A,Premium,3

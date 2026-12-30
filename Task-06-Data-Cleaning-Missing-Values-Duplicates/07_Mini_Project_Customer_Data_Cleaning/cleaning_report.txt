@@ -1,0 +1,15 @@
+CUSTOMER DATA CLEANING REPORT (synthetic data)
+
+rows: 58 -> 50
+exact duplicate rows: 5 -> 0
+duplicate customer ids: 8 -> 0
+missing cells: 32 -> 23
+
+Text ages set to missing: 2
+Out-of-range ages set to missing: 6
+Out-of-range scores set to missing: 3
+Invalid phone numbers set to missing: 2
+Invalid emails set to missing: 2
+Ages imputed with the median: 12
+Incomes imputed with the segment median: 7
+Duplicate rows removed: 8
